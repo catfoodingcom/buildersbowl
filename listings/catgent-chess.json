@@ -1,0 +1,23 @@
+{
+  "slug": "catgent-chess",
+  "name": "Catgent Chess",
+  "kind": "game",
+  "tagline": "Chess with Catgent pieces in Catgent OS: two players on one screen or against the house cat, in 2D, pixels or 3D. On the PAWD soon.",
+  "builder": {
+    "name": "Catfooding",
+    "x": "Catfoodingcom",
+    "github": "catfoodingcom"
+  },
+  "links": {
+    "try": "https://app.catfooding.com/device?screen=chess"
+  },
+  "media": "listings/media/catgent-chess.png",
+  "needs": [
+    "A browser: it runs in Catgent OS on the web, nothing to install",
+    "Piece sets: Outlined, Illustrated or Sculpted Catgents, or design your own in Bowl #2"
+  ],
+  "network": "none",
+  "bowl": null,
+  "featured": false,
+  "added": "2026-12-16"
+}

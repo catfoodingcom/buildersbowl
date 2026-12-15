@@ -1,5 +1,30 @@
 [
   {
+    "slug": "catgent-chess-sets",
+    "name": "Catgent chess sets",
+    "kind": "skill",
+    "tagline": "Give your coding agent the kit to design 3D chess pieces for Catgent Chess: dress the Catgent, or make the whole piece yourself.",
+    "builder": {
+      "name": "Catfooding",
+      "x": "Catfoodingcom",
+      "github": "catfoodingcom"
+    },
+    "links": {
+      "try": "https://github.com/catfoodingcom/catgent-chess-sets/blob/main/START-HERE.md",
+      "code": "https://github.com/catfoodingcom/catgent-chess-sets"
+    },
+    "media": "listings/media/catgent-chess-sets.png",
+    "needs": [
+      "A coding agent that can run commands (Claude Code, Codex or similar); a chat-only assistant can explain the steps but can't build the pieces",
+      "Node.js 20 or newer",
+      "A browser, to preview your set"
+    ],
+    "network": "none",
+    "bowl": 2,
+    "featured": true,
+    "added": "2026-12-15"
+  },
+  {
     "slug": "catfooding-onchain-skills",
     "name": "Catfooding onchain skills",
     "kind": "skill",

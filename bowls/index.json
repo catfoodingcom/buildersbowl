@@ -1,5 +1,45 @@
 [
   {
+    "number": 2,
+    "title": "Design a chess set",
+    "tagline": "With your coding agent, design twelve 3D chess pieces for Catgent Chess: dress the Catgent, or make the whole piece yourself. Then see them on the board.",
+    "date": "2026-12-15",
+    "where": "Online, on your own with your coding agent; at Catfooding meetups next season",
+    "status": "open",
+    "network": "none",
+    "kit": "https://github.com/catfoodingcom/catgent-chess-sets",
+    "prompt": "Clone https://github.com/catfoodingcom/catgent-chess-sets into a new folder for it (suggest where first). Then read START-HERE.md and SKILL.md and walk me through designing my own Catgent chess set. Start by asking me which track (dress the Catgent, or open design) and a theme. Keep going on your own; stop only when you need my answer or my choice between designs.",
+    "needs": [
+      "A coding agent that can run commands (Claude Code, Codex or similar); a chat-only assistant can explain the steps but can't build the pieces",
+      "Node.js 20 or newer",
+      "A browser, to preview your set"
+    ],
+    "steps": [
+      "Get the kit and run npm install.",
+      "See the example: build the Sculpted Catgents set and open it in the preview.",
+      "Pick a track. Dress the Catgent: the Catgent is every piece, and you design what each one wears and holds. Open design: you make the whole piece, your own cat, a pixel set, or something that isn't a cat at all.",
+      "Pick a theme that gives six roles six clearly different looks.",
+      "Start your set from the template for your track and fill in set.json: name, a one-line note, you, and your licence.",
+      "Design the pieces with your agent, king first. Build and preview after each one.",
+      "Check it: node check.mjs until all 12 pass.",
+      "The eye test: in the preview, go through Piece, Line-up and Board, and look from above.",
+      "Share it: a pull request on the kit with your set's folder and a screenshot of your board."
+    ],
+    "challenge": {
+      "title": "Every piece at a glance",
+      "text": [
+        "Make a set where every piece reads at a glance, from the side and from above, and the theme holds all six roles together.",
+        "You've done it when check.mjs passes, and someone who hasn't seen your set can name each piece on the board without help."
+      ]
+    },
+    "safety": [
+      "No wallet, no chain, nothing to pay: it all runs on your machine.",
+      "The preview runs on your own computer only (localhost) and serves just the kit's preview, your built models and three.js.",
+      "Your set's props.mjs is code your agent writes and runs on your machine: read what it adds before you share it.",
+      "Original designs only: nothing copied from another chess set, game, film or brand, and no one else's characters."
+    ]
+  },
+  {
     "number": 1,
     "title": "Spot the fake",
     "tagline": "Give your coding agent the Catfooding skills, adopt a Catgent on Avalanche Fuji, then hunt for fake stock tokens.",
